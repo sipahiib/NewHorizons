@@ -1,0 +1,487 @@
+{
+  "pages": {
+    "cirg_statement": {
+      "url": "https://cirg.org/statements/1/",
+      "text": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography — CIRG Initial Assessment of Anthropic’s Findings on Lattice Cryptography By the Cryptography Incident Review Group ( cirg.org ) November 30, 2026 On November 16th, Anthropic shared with several of us a collection of mathematical results about lattice cryptography , a leading category of “post-quantum” cryptography (PQC)&nbsp;— the term for cryptosystems meant to be secure against attacks by future quantum computers. We welcome cryptographic research of this kind by frontier AI labs, with responsible disclosure of the results. Anthropic’s findings relate to two flavors of lattices: structured ones and unstructured ones. A family of structured lattices called module lattices forms the basis of several NIST PQC standards. Unstructured lattices are the foundation for other cryptosystems that are less efficient, but may offer fewer avenues for attack. Anthropic’s most prominent claim is a quantum, quasi-polynomial-time algorithm for attacking certain module-lattice problems, including some versions of Ring- and Module-LWE. 1 This is discussed below. By contrast, Anthropic said it found no improvement in classical (non-quantum) attacks on any mainstream lattice cryptosystems of either flavor, or in quantum attacks on the unstructured ones. Moreover, other findings in its report strengthen the theoretical foundation for cryptography based on unstructured lattices. We view this as meaningful evidence in support of the post-quantum security of mainstream unstructured-lattice systems. NIST structured-lattice PQC standards. At present, when applied to NIST’s structured-lattice standards (currently ML-KEM and ML-DSA), Anthropic’s attack algorithm requires vastly more computation than the best previously known attacks. Those earlier attacks are already far beyond practical reach, and the scale of the new attack is galactic . 2 Moreover, the attack requires large-scale quantum computation, which is far more costly to carry out than classical computation of comparable scale. The significance of the new attack is asymptotic : it says that if these standards were scaled up in a certain way, their quantum security would increase much more slowly than previously believed. 3 This asymptotic improvement comes from exploiting the kind of algebraic structure used in these standards. It is reasonable to expect that the attack will be improved in the near future. A key question is whether such improvements will actually reduce the cost of breaking the NIST standards or other practical structured-lattice systems. Recommendations. We recommend continuing the transition to post-quantum cryptography. At present, the reported attack falls far short of compromising the current NIST standards, and delaying the transition would prolong reliance on existing systems that can be broken with far fewer quantum resources than this new attack requires. Researchers should continue to assess whether these or other techniques could threaten the standards’ intended security. We recommend that those adopting the current NIST standards choose the highest security level each application can support. We also encourage hybrids that combine schemes based on different mathematical foundations, and we recommend designing agile systems so that individual schemes can be replaced quickly if the need arises. To provide a wider choice of alternatives, we strongly recommend that NIST and other bodies prioritize standardizing additional public-key cryptosystems based on diverse designs, even at some cost in efficiency. Finally, we urge frontier AI labs to work with the cryptographic community to assess the systems we rely on today and those we may rely on tomorrow, and to share their findings&nbsp;— including what they tried, which systems resisted attack, and how much effort they devoted to each. This collaboration should be part of a broader investment in cryptanalysis and in the design of more resilient cryptographic systems. Specifically (and ignoring polynomial factors in the input length), the asymptotic running time is n poly( k ) log( n ) for module lattices of rank k over power-of-two cyclotomic rings of degree n ; this is n O(log n ) for fixed rank k . Anthropic’s result is separate from recent classical, slightly subexponential-time attacks on structured lattices using OpenAI’s refutation of the Exponential Time Hypothesis. ↑ We used AI models to help optimize the current attack and estimate its cost. To give a sense of scale, even (say) 2 1000 quantum operations would be far below its cost for the smallest parameter sets (ML-KEM-512 and ML-DSA-44), even under assumptions favorable to the attacker. ↑ More precisely, the asymptotic speedup applies as the degree n of each structured component grows. By contrast, ML-KEM and ML-DSA reach higher security levels by increasing the number of components (the rank k ) while keeping n =256 fixed. ↑"
+    },
+    "ntt_261201b": {
+      "url": "https://group.ntt/en/newsrelease/2026/12/01/261201b.html",
+      "text": "Notice regarding the Status of Stock Repurchases (Under the Provisions of NTT's Articles of Incorporation pursuant to Paragraph 2, Article 165 of the Companies Act of Japan) | Press Release | NTT Microsoft ends support for Internet Explorer on June 16, 2022. We recommend using one of the browsers listed below. Microsoft Edge（Latest version）&nbsp; Mozilla Firefox（Latest version）&nbsp; Google Chrome（Latest version）&nbsp; Apple Safari（Latest version）&nbsp; Please contact your browser provider for download and installation instructions. NTT STORY Contact JAPANESE Search Search Menu About NTT Back to Menu Top About NTT Top About NTT Top Group Companies Group Companies Back to Previous Menu Group Companies Top Group Companies Top Alphabetical Index Affiliated Companies Index NTT STORY Contact JAPANESE Business Business Back to Previous Menu Business Top Business Top Integrated ICT Business Global Solutions Business Regional Communications Business Others (Real Estate, Energy and Others) NTT STORY Contact JAPANESE NTT Group's Core & Values History At a glance Brand Projects IOWN AI Back to Previous Menu Group Companies Top Group Companies Top Alphabetical Index Affiliated Companies Index NTT STORY Contact JAPANESE Back to Previous Menu Business Top Business Top Integrated ICT Business Global Solutions Business Regional Communications Business Others (Real Estate, Energy and Others) NTT STORY Contact JAPANESE NTT STORY Contact JAPANESE close Newsroom Back to Menu Top Newsroom Top Newsroom Top Press Release Topics Notice NTT STORY Contact JAPANESE close Investor Relations Back to Menu Top Investor Relations Top Investor Relations Top Management Policy Management Policy Back to Previous Menu Management Policy Top Management Policy Top Message from the CEO Medium-Term Management Strategy Profiles Business Operation Plans Corporate Governance NTT STORY Contact JAPANESE Financial Data Financial Data Back to Previous Menu Financial Data Top Financial Data Top Financial Highlights Forecast Summary Information by Segment Number of Subscribers NTT STORY Contact JAPANESE Stock Information Stock Information Back to Previous Menu Stock Information Top Stock Information Top About NTT Stock Shareholder Return IR Calendar Shareholders' Meetings History Offering of Government-owned Shares Stock Price Information ADR Information Analyst Coverage Regulations Disclosure Policy Bonds &amp; Ratings Information NTT STORY Contact JAPANESE IR Library IR Library Back to Previous Menu IR Library Top IR Library Top Latest IR Information IR Events · Presentations IR Presentations Financial Results Securities Report Timely Disclosure Integrated Report NTT STORY Contact JAPANESE IR News IR Calendar FAQ Contact IR Back to Previous Menu Management Policy Top Management Policy Top Message from the CEO Medium-Term Management Strategy Profiles Business Operation Plans Corporate Governance NTT STORY Contact JAPANESE Back to Previous Menu Financial Data Top Financial Data Top Financial Highlights Forecast Summary Information by Segment Number of Subscribers NTT STORY Contact JAPANESE Back to Previous Menu Stock Information Top Stock Information Top About NTT Stock Shareholder Return IR Calendar Shareholders' Meetings History Offering of Government-owned Shares Stock Price Information ADR Information Analyst Coverage Regulations Disclosure Policy Bonds &amp; Ratings Information NTT STORY Contact JAPANESE Back to Previous Menu IR Library Top IR Library Top Latest IR Information IR Events · Presentations IR Presentations Financial Results Securities Report Timely Disclosure Integrated Report NTT STORY Contact JAPANESE NTT STORY Contact JAPANESE close R&amp;D Back to Menu Top R&amp;D Top R&amp;D Top News Interview About NTT R&amp;D Organizational Structure of NTT R&amp;D Location Contact R&amp;D NTT STORY Contact JAPANESE close Sustainability Back to Menu Top Sustainability Top Sustainability Top Message from Management Sustainability Management Sustainability Management Back to Previous Menu Sustainability Management Top Sustainability Management Top NTT Group's Global Sustainability Charter Organization for Implementation Stakeholder Engagement NTT STORY Contact JAPANESE Materiality NTT's Sustainability Efforts NTT's Sustainability Efforts Back to Previous Menu NTT's Sustainability Efforts Top NTT's Sustainability Efforts Top Sustainability Stories Highlighted Actions Sustainability Conference Archive NTT STORY Contact JAPANESE Environment Environment Back to Pre"
+    },
+    "ntt_261201a": {
+      "url": "https://group.ntt/en/newsrelease/2026/12/01/261201a.html",
+      "text": "NTT, 1FINITY and NEC Develop and Demonstrate Optical Network Controller Technology for Open APN Large-scale trial validates recovery from major failures across one million optical paths and reduces operational workload by 50% | Press Release | NTT Microsoft ends support for Internet Explorer on June 16, 2022. We recommend using one of the browsers listed below. Microsoft Edge（Latest version）&nbsp; Mozilla Firefox（Latest version）&nbsp; Google Chrome（Latest version）&nbsp; Apple Safari（Latest version）&nbsp; Please contact your browser provider for download and installation instructions. NTT STORY Contact JAPANESE Search Search Menu About NTT Back to Menu Top About NTT Top About NTT Top Group Companies Group Companies Back to Previous Menu Group Companies Top Group Companies Top Alphabetical Index Affiliated Companies Index NTT STORY Contact JAPANESE Business Business Back to Previous Menu Business Top Business Top Integrated ICT Business Global Solutions Business Regional Communications Business Others (Real Estate, Energy and Others) NTT STORY Contact JAPANESE NTT Group's Core & Values History At a glance Brand Projects IOWN AI Back to Previous Menu Group Companies Top Group Companies Top Alphabetical Index Affiliated Companies Index NTT STORY Contact JAPANESE Back to Previous Menu Business Top Business Top Integrated ICT Business Global Solutions Business Regional Communications Business Others (Real Estate, Energy and Others) NTT STORY Contact JAPANESE NTT STORY Contact JAPANESE close Newsroom Back to Menu Top Newsroom Top Newsroom Top Press Release Topics Notice NTT STORY Contact JAPANESE close Investor Relations Back to Menu Top Investor Relations Top Investor Relations Top Management Policy Management Policy Back to Previous Menu Management Policy Top Management Policy Top Message from the CEO Medium-Term Management Strategy Profiles Business Operation Plans Corporate Governance NTT STORY Contact JAPANESE Financial Data Financial Data Back to Previous Menu Financial Data Top Financial Data Top Financial Highlights Forecast Summary Information by Segment Number of Subscribers NTT STORY Contact JAPANESE Stock Information Stock Information Back to Previous Menu Stock Information Top Stock Information Top About NTT Stock Shareholder Return IR Calendar Shareholders' Meetings History Offering of Government-owned Shares Stock Price Information ADR Information Analyst Coverage Regulations Disclosure Policy Bonds &amp; Ratings Information NTT STORY Contact JAPANESE IR Library IR Library Back to Previous Menu IR Library Top IR Library Top Latest IR Information IR Events · Presentations IR Presentations Financial Results Securities Report Timely Disclosure Integrated Report NTT STORY Contact JAPANESE IR News IR Calendar FAQ Contact IR Back to Previous Menu Management Policy Top Management Policy Top Message from the CEO Medium-Term Management Strategy Profiles Business Operation Plans Corporate Governance NTT STORY Contact JAPANESE Back to Previous Menu Financial Data Top Financial Data Top Financial Highlights Forecast Summary Information by Segment Number of Subscribers NTT STORY Contact JAPANESE Back to Previous Menu Stock Information Top Stock Information Top About NTT Stock Shareholder Return IR Calendar Shareholders' Meetings History Offering of Government-owned Shares Stock Price Information ADR Information Analyst Coverage Regulations Disclosure Policy Bonds &amp; Ratings Information NTT STORY Contact JAPANESE Back to Previous Menu IR Library Top IR Library Top Latest IR Information IR Events · Presentations IR Presentations Financial Results Securities Report Timely Disclosure Integrated Report NTT STORY Contact JAPANESE NTT STORY Contact JAPANESE close R&amp;D Back to Menu Top R&amp;D Top R&amp;D Top News Interview About NTT R&amp;D Organizational Structure of NTT R&amp;D Location Contact R&amp;D NTT STORY Contact JAPANESE close Sustainability Back to Menu Top Sustainability Top Sustainability Top Message from Management Sustainability Management Sustainability Management Back to Previous Menu Sustainability Management Top Sustainability Management Top NTT Group's Global Sustainability Charter Organization for Implementation Stakeholder Engagement NTT STORY Contact JAPANESE Materiality NTT's Sustainability Efforts NTT's Sustainability Efforts Back to Previous Menu NTT's Sustainability Efforts Top NTT's Sustainability Efforts Top Sustainability Stories Highlighted Actions Sustainability Conference Archive NTT STORY "
+    },
+    "nasa_ng25_launch": {
+      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+      "text": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25 - NASA Explore Search News &amp; Events News &amp; Events News Releases Recently Published Video Series on NASA+ Podcasts &amp; Audio Blogs Newsletters Social Media Media Resources Events Upcoming Launches &amp; Landings Virtual Guest Program Multimedia Multimedia NASA+ Images NASA Live NASA Apps Podcasts Image of the Day e-Books 3D Resources Interactives STEM Multimedia NASA Brand &amp; Usage Guidelines NASA+ Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News &amp; Events Multimedia NASA+ Featured 2 min read NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25 article 2 days ago 6 min read NASA’s Europa Clipper Zooming by Earth on Way to Jupiter’s Icy Moon article 6 days ago 5 min read Teams Lock in Mission Architecture for NASA’s SR-1 Freedom article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto &amp; Dwarf Planets Asteroids, Comets &amp; Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics &amp; Space Science The Sun &amp; Heliophysics Biological &amp; Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in the Air NASA Aircraft Flight Research Innovation Supersonic Flight Air Traffic Solutions Green Aviation Tech Drones &amp; You Technology Technology Transfer &amp; Spinoffs Space Travel Living in Space Lunar Surface Technology Manufacturing and Materials Robotics Science Instruments Computing Learning Resources For Students For Educators For Colleges and Universities For Professionals Science for Everyone Requests for Exhibits, Artifacts, Speakers &amp; Flyovers STEM Engagement at NASA About NASA NASA&#039;s Impacts Centers and Facilities Directorates Organizations People of NASA Careers Internships Our History Doing Business with NASA Get Involved Contact NASA en Español Ciencia Aeronáutica Ciencias Terrestres Sistema Solar Universo News &amp; Events News Releases Recently Published Video Series on NASA+ Podcasts &amp; Audio Blogs Newsletters Social Media Media Resources Events Upcoming Launches &amp; Landings Virtual Guest Program Multimedia NASA+ Images NASA Live NASA Apps Podcasts Image of the Day e-Books 3D Resources Interactives STEM Multimedia NASA Brand &amp; Usage Guidelines Featured 6 min read NASA’s Europa Clipper Zooming by Earth on Way to Jupiter’s Icy Moon article 6 days ago 3 min read NASA’s Hubble Views Ocean of Stars in Groundwork for Roman article 6 days ago 4 min read NASA’s Titan-Bound Dragonfly Rotorcraft Gets Its Eyes article 7 days ago Highlights 9 min read Becoming an Astronaut: Frequently Asked Questions article 3 weeks ago 1 min read Astronaut Selection Timeline article 3 weeks ago 2 min read NASA Astronauts to Answer Questions from Florida Students article 4 weeks ago Highlights 2 min read Nor’easter Churns Atlantic Waters article 6 hours ago 2 min read Amendment 72: A.17 Hydrosphere Corrections article 13 hours ago 1 min read Earth Information for Food article 17 hours ago Highlights 4 min read NASA’s Titan-Bound Dragonfly Rotorcraft Gets Its Eyes article 7 days ago 4 min read NASA+ Documentary Captures Europa Clipper’s Journey Into Deep Space article 1 week ago 2 min read Amendment 82: New Opportunity: D.11 U.S. Contributions to Ariel Preparatory Science article 2 weeks ago Highlights 3 min read NASA’s Hubble Views Ocean of Stars in Groundwork for Roman article 6 days ago 3 min read Amateur Astronomer? Be a Kilonova Catcher! article 7 days ago 3 min read NASA Hubble’s New View of NGC 4394 Raises the Bar article 7 days ago Highlights 2 min read Amendment 72: A",
+      "images": [
+        "https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/06/sr-1-freedom-11-6-2026.png",
+        "https://www.nasa.gov/wp-content/uploads/2018/01/randy_bresnick_0.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2022/08/jsc2020e000649_web.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/11/freedom-crossing-downlink-nov-5.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/11/theeuropaconceptposter-digitalassets-keyart-1-1-notitle-fnl-option1-centered.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/09/a200-king-air-da.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2023/03/690852main_ED12-0317-012_full.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/11/55641408105-cd488491d8-k.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/11/srd-fsp-isru02b.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/11/joins-at-voyager-02.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/11/stmd-exteriorlunarbase-hdlandscapeversion-2026-0521.png",
+        "https://www.nasa.gov/wp-content/uploads/2026/03/a2crew-7ff19d.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/03/suit-patch.jpg"
+      ]
+    },
+    "nasa_ng25_capture": {
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm/",
+      "text": "Cygnus XL Cargo Craft Captured with Robotic Arm - NASA Explore Search News &amp; Events News &amp; Events News Releases Recently Published Video Series on NASA+ Podcasts &amp; Audio Blogs Newsletters Social Media Media Resources Events Upcoming Launches &amp; Landings Virtual Guest Program Multimedia Multimedia NASA+ Images NASA Live NASA Apps Podcasts Image of the Day e-Books 3D Resources Interactives STEM Multimedia NASA Brand &amp; Usage Guidelines NASA+ Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News &amp; Events Multimedia NASA+ Featured 2 min read NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25 article 2 days ago 6 min read NASA’s Europa Clipper Zooming by Earth on Way to Jupiter’s Icy Moon article 6 days ago 5 min read Teams Lock in Mission Architecture for NASA’s SR-1 Freedom article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto &amp; Dwarf Planets Asteroids, Comets &amp; Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics &amp; Space Science The Sun &amp; Heliophysics Biological &amp; Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in the Air NASA Aircraft Flight Research Innovation Supersonic Flight Air Traffic Solutions Green Aviation Tech Drones &amp; You Technology Technology Transfer &amp; Spinoffs Space Travel Living in Space Lunar Surface Technology Manufacturing and Materials Robotics Science Instruments Computing Learning Resources For Students For Educators For Colleges and Universities For Professionals Science for Everyone Requests for Exhibits, Artifacts, Speakers &amp; Flyovers STEM Engagement at NASA About NASA NASA&#039;s Impacts Centers and Facilities Directorates Organizations People of NASA Careers Internships Our History Doing Business with NASA Get Involved Contact NASA en Español Ciencia Aeronáutica Ciencias Terrestres Sistema Solar Universo News &amp; Events News Releases Recently Published Video Series on NASA+ Podcasts &amp; Audio Blogs Newsletters Social Media Media Resources Events Upcoming Launches &amp; Landings Virtual Guest Program Multimedia NASA+ Images NASA Live NASA Apps Podcasts Image of the Day e-Books 3D Resources Interactives STEM Multimedia NASA Brand &amp; Usage Guidelines Featured 6 min read NASA’s Europa Clipper Zooming by Earth on Way to Jupiter’s Icy Moon article 6 days ago 3 min read NASA’s Hubble Views Ocean of Stars in Groundwork for Roman article 6 days ago 4 min read NASA’s Titan-Bound Dragonfly Rotorcraft Gets Its Eyes article 7 days ago Highlights 9 min read Becoming an Astronaut: Frequently Asked Questions article 3 weeks ago 1 min read Astronaut Selection Timeline article 3 weeks ago 2 min read NASA Astronauts to Answer Questions from Florida Students article 4 weeks ago Highlights 2 min read Nor’easter Churns Atlantic Waters article 6 hours ago 2 min read Amendment 72: A.17 Hydrosphere Corrections article 13 hours ago 1 min read Earth Information for Food article 17 hours ago Highlights 4 min read NASA’s Titan-Bound Dragonfly Rotorcraft Gets Its Eyes article 7 days ago 4 min read NASA+ Documentary Captures Europa Clipper’s Journey Into Deep Space article 1 week ago 2 min read Amendment 82: New Opportunity: D.11 U.S. Contributions to Ariel Preparatory Science article 2 weeks ago Highlights 3 min read NASA’s Hubble Views Ocean of Stars in Groundwork for Roman article 6 days ago 3 min read Amateur Astronomer? Be a Kilonova Catcher! article 7 days ago 3 min read NASA Hubble’s New View of NGC 4394 Raises the Bar article 7 days ago Highlights 2 min read Amendment 72: A.17 Hydros",
+      "images": [
+        "https://www.nasa.gov/wp-content/uploads/2026/12/blog-cygusxl-ng25-capture-120126.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/06/sr-1-freedom-11-6-2026.png",
+        "https://www.nasa.gov/wp-content/uploads/2018/01/randy_bresnick_0.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2022/08/jsc2020e000649_web.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/11/freedom-crossing-downlink-nov-5.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/11/theeuropaconceptposter-digitalassets-keyart-1-1-notitle-fnl-option1-centered.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/09/a200-king-air-da.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2023/03/690852main_ED12-0317-012_full.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/11/55641408105-cd488491d8-k.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/11/srd-fsp-isru02b.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/11/joins-at-voyager-02.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/11/stmd-exteriorlunarbase-hdlandscapeversion-2026-0521.png",
+        "https://www.nasa.gov/wp-content/uploads/2026/03/a2crew-7ff19d.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/03/suit-patch.jpg"
+      ]
+    },
+    "nasa_ng25_installed": {
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-installed-on-station-for-cargo-operations/",
+      "text": "Cygnus XL Installed on Station for Cargo Operations - NASA Explore Search News &amp; Events News &amp; Events News Releases Recently Published Video Series on NASA+ Podcasts &amp; Audio Blogs Newsletters Social Media Media Resources Events Upcoming Launches &amp; Landings Virtual Guest Program Multimedia Multimedia NASA+ Images NASA Live NASA Apps Podcasts Image of the Day e-Books 3D Resources Interactives STEM Multimedia NASA Brand &amp; Usage Guidelines NASA+ Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News &amp; Events Multimedia NASA+ Featured 2 min read NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25 article 2 days ago 6 min read NASA’s Europa Clipper Zooming by Earth on Way to Jupiter’s Icy Moon article 6 days ago 5 min read Teams Lock in Mission Architecture for NASA’s SR-1 Freedom article 7 days ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto &amp; Dwarf Planets Asteroids, Comets &amp; Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics &amp; Space Science The Sun &amp; Heliophysics Biological &amp; Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in the Air NASA Aircraft Flight Research Innovation Supersonic Flight Air Traffic Solutions Green Aviation Tech Drones &amp; You Technology Technology Transfer &amp; Spinoffs Space Travel Living in Space Lunar Surface Technology Manufacturing and Materials Robotics Science Instruments Computing Learning Resources For Students For Educators For Colleges and Universities For Professionals Science for Everyone Requests for Exhibits, Artifacts, Speakers &amp; Flyovers STEM Engagement at NASA About NASA NASA&#039;s Impacts Centers and Facilities Directorates Organizations People of NASA Careers Internships Our History Doing Business with NASA Get Involved Contact NASA en Español Ciencia Aeronáutica Ciencias Terrestres Sistema Solar Universo News &amp; Events News Releases Recently Published Video Series on NASA+ Podcasts &amp; Audio Blogs Newsletters Social Media Media Resources Events Upcoming Launches &amp; Landings Virtual Guest Program Multimedia NASA+ Images NASA Live NASA Apps Podcasts Image of the Day e-Books 3D Resources Interactives STEM Multimedia NASA Brand &amp; Usage Guidelines Featured 6 min read NASA’s Europa Clipper Zooming by Earth on Way to Jupiter’s Icy Moon article 6 days ago 3 min read NASA’s Hubble Views Ocean of Stars in Groundwork for Roman article 6 days ago 4 min read NASA’s Titan-Bound Dragonfly Rotorcraft Gets Its Eyes article 7 days ago Highlights 9 min read Becoming an Astronaut: Frequently Asked Questions article 3 weeks ago 1 min read Astronaut Selection Timeline article 3 weeks ago 2 min read NASA Astronauts to Answer Questions from Florida Students article 4 weeks ago Highlights 2 min read Nor’easter Churns Atlantic Waters article 6 hours ago 2 min read Amendment 72: A.17 Hydrosphere Corrections article 13 hours ago 1 min read Earth Information for Food article 17 hours ago Highlights 4 min read NASA’s Titan-Bound Dragonfly Rotorcraft Gets Its Eyes article 7 days ago 4 min read NASA+ Documentary Captures Europa Clipper’s Journey Into Deep Space article 1 week ago 2 min read Amendment 82: New Opportunity: D.11 U.S. Contributions to Ariel Preparatory Science article 2 weeks ago Highlights 3 min read NASA’s Hubble Views Ocean of Stars in Groundwork for Roman article 6 days ago 3 min read Amateur Astronomer? Be a Kilonova Catcher! article 7 days ago 3 min read NASA Hubble’s New View of NGC 4394 Raises the Bar article 7 days ago Highlights 2 min read Amendment 72: A.17 Hy",
+      "images": [
+        "https://www.nasa.gov/wp-content/uploads/2026/12/iss-12-01-26.png",
+        "https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/06/sr-1-freedom-11-6-2026.png",
+        "https://www.nasa.gov/wp-content/uploads/2018/01/randy_bresnick_0.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2022/08/jsc2020e000649_web.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/11/freedom-crossing-downlink-nov-5.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/11/theeuropaconceptposter-digitalassets-keyart-1-1-notitle-fnl-option1-centered.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/09/a200-king-air-da.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2023/03/690852main_ED12-0317-012_full.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/11/55641408105-cd488491d8-k.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/11/srd-fsp-isru02b.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/11/joins-at-voyager-02.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/11/stmd-exteriorlunarbase-hdlandscapeversion-2026-0521.png",
+        "https://www.nasa.gov/wp-content/uploads/2026/03/a2crew-7ff19d.jpg",
+        "https://www.nasa.gov/wp-content/uploads/2026/03/suit-patch.jpg"
+      ]
+    },
+    "nasa_terra_earthdata": {
+      "url": "https://www.earthdata.nasa.gov/news/nasa-terra-mission-end-science-data-collection",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "nasa_terra_science_blog": {
+      "url": "https://science.nasa.gov/earth/nasa-terra-satellite/",
+      "error": "HTTP Error 404: Not Found"
+    }
+  },
+  "nasa": {
+    "m1_crs25_all": [],
+    "m1_crs25_vid": [],
+    "m1_plant_vid": [
+      {
+        "nasa_id": "KSC-20250806-MH-NAS01-0001-Veg_03J_Aboard_ISS_iss064m120041018-M15939",
+        "date": "2025-08-06",
+        "title": "NASA astronaut Mike Hopkins planting Veg‑03J aboard ISS",
+        "desc": "In 2021, NASA astronaut Mike Hopkins planted Veg‑03J aboard the International Space Station using seed film for the first time. This advancement in planting technology streamlines crop initiation for "
+      }
+    ],
+    "m1_plant_img": [
+      {
+        "nasa_id": "KSC-20190516-PH_KLS01_0011",
+        "date": "2019-05-16",
+        "title": "SSPF - 25 Year Anniversary Then & Now",
+        "desc": "Ground unit experiment chambers for the Veggie plant growth system, at right, and the Advanced Plant Habitat, at left, are in view in a laboratory inside the Space Station Processing Facility (SSPF) a"
+      },
+      {
+        "nasa_id": "KSC-20190516-PH_KLS01_0018",
+        "date": "2019-05-16",
+        "title": "SSPF - 25 Year Anniversary Then & Now",
+        "desc": "A view of the Veggie and Advanced Plant Habitat walk-in experiment chambers in a laboratory inside the Space Station Processing Facility (SSPF) at NASA's Kennedy Space Center in Florida, on May 16, 20"
+      },
+      {
+        "nasa_id": "KSC-20190516-PH_KLS01_0013",
+        "date": "2019-05-16",
+        "title": "SSPF - 25 Year Anniversary Then & Now",
+        "desc": "Ground unit experiment chambers for the Veggie plant growth system, at right, and the Advanced Plant Habitat, at left, are in view in a laboratory inside the Space Station Processing Facility (SSPF) a"
+      },
+      {
+        "nasa_id": "KSC-20190516-PH_KLS01_0008",
+        "date": "2019-05-16",
+        "title": "SSPF - 25 Year Anniversary Then & Now",
+        "desc": "Ground unit experiment chambers for the Veggie plant growth system and the Advanced Plant Habitat are in view in a laboratory inside the Space Station Processing Facility (SSPF) at NASA’s Kennedy Spac"
+      },
+      {
+        "nasa_id": "KSC-20161117-PH_SWW01_0024",
+        "date": "2016-11-17",
+        "title": "Advanced Plant Habitat",
+        "desc": "A test unit, or prototype, of NASA's Advanced Plant Habitat (APH) was delivered to the Space Station Processing Facility at the agency's Kennedy Space Center in Florida. The APH is the largest plant c"
+      },
+      {
+        "nasa_id": "KSC-20161117-PH_SWW01_0021",
+        "date": "2016-11-17",
+        "title": "Advanced Plant Habitat",
+        "desc": "A test unit, or prototype, of NASA's Advanced Plant Habitat (APH) was delivered to the Space Station Processing Facility at the agency's Kennedy Space Center in Florida. The APH is the largest plant c"
+      },
+      {
+        "nasa_id": "KSC-20161117-PH_SWW01_0011",
+        "date": "2016-11-17",
+        "title": "Advanced Plant Habitat",
+        "desc": "A test unit, or prototype, of NASA's Advanced Plant Habitat (APH) was delivered to the Space Station Processing Facility at the agency's Kennedy Space Center in Florida. The APH is the largest plant c"
+      },
+      {
+        "nasa_id": "KSC-20161117-PH_SWW01_0010",
+        "date": "2016-11-17",
+        "title": "Advanced Plant Habitat",
+        "desc": "A test unit, or prototype, of NASA's Advanced Plant Habitat (APH) was delivered to the Space Station Processing Facility at the agency's Kennedy Space Center in Florida. The APH is the largest plant c"
+      }
+    ],
+    "m1_biotech_img": [],
+    "r2_terra_launch_vid": [
+      {
+        "nasa_id": "ksc_011005_aura_images",
+        "date": "2005-01-11",
+        "title": "KSC-05-S-00006",
+        "desc": "NASA's latest addition to its fleet of Earth-observing satellites is getting down to business and breaking new ground.  Launched in July of 2004, Aura --a powerful research platform in space -- is off"
+      },
+      {
+        "nasa_id": "GSFC_20180605_MODIS_m12819_EarthData",
+        "date": "2018-06-05",
+        "title": "NASA's Worldview – Two Decades of Earth Data",
+        "desc": "Powerful Earth-observing instruments aboard NASA's Terra and Aqua satellites, launched in 1999 and 2002, respectively, have observed nearly two decades of planetary change. Now, for the first time, al"
+      },
+      {
+        "nasa_id": "GSFC_20160613_JSC_m12275_Piers_Sellers",
+        "date": "2016-06-13",
+        "title": "Piers Sellers Media Resources: JSC Interview",
+        "desc": "Piers Sellers, who passed away on Dec. 23 more than a year after learning he had pancreatic cancer, leaves behind a dynamic legacy at NASA. As an astronaut he helped build the International Space Stat"
+      },
+      {
+        "nasa_id": "GSFC_20160613_Hyperwall_m12275_Piers_Sellers",
+        "date": "2016-06-13",
+        "title": "Piers Sellers Media Resources: At Goddard Hyperwall",
+        "desc": "Piers Sellers, who passed away on Dec. 23 more than a year after learning he had pancreatic cancer, leaves behind a dynamic legacy at NASA. As an astronaut he helped build the International Space Stat"
+      },
+      {
+        "nasa_id": "GSFC_20160613_Medal_m12275_Piers_Sellers_Nomination",
+        "date": "2016-06-13",
+        "title": "Piers Sellers Media Resources: Nomination Video for NASA's Distinguished Service Medal",
+        "desc": "Piers Sellers, who passed away on Dec. 23 more than a year after learning he had pancreatic cancer, leaves behind a dynamic legacy at NASA. As an astronaut he helped build the International Space Stat"
+      },
+      {
+        "nasa_id": "GSFC_20150924_Landsat_m12013_BirdReturns",
+        "date": "2015-09-24",
+        "title": "Landsat Helps Feed the Birds",
+        "desc": "The BirdReturns program, created by The Nature Conservancy of California, is an effort to provide \"pop-up habitats\" for some of the millions of shorebirds, such as sandpipers and plovers, that migrate"
+      },
+      {
+        "nasa_id": "GSFC_20150924_BirdReturns_m12013_Probability",
+        "date": "2015-09-24",
+        "title": "Landsat Helps Feed the Birds: Bird Returns Probability",
+        "desc": "The BirdReturns program, created by The Nature Conservancy of California, is an effort to provide \"pop-up habitats\" for some of the millions of shorebirds, such as sandpipers and plovers, that migrate"
+      },
+      {
+        "nasa_id": "GSFC_20150924_Landsat_m12013_Sacramento_Surface_Water",
+        "date": "2015-09-24",
+        "title": "Landsat Helps Feed the Birds: Sacramento Surface Water",
+        "desc": "The BirdReturns program, created by The Nature Conservancy of California, is an effort to provide \"pop-up habitats\" for some of the millions of shorebirds, such as sandpipers and plovers, that migrate"
+      }
+    ],
+    "r2_terra_spacecraft_img": [
+      {
+        "nasa_id": "PIA00469",
+        "date": "1996-10-23",
+        "title": "Venus - Complex Network of Narrow Fractures Near Hestia Rupes Region",
+        "desc": "This image from NASA Magellan spacecraft covers region near Hestia Rupes on the northwestern corner of Aphrodite Terra.  The complex network of narrow (<1 kilometer) fractures in the center of the ima"
+      },
+      {
+        "nasa_id": "KSC-04pd1475",
+        "date": "2004-07-15",
+        "title": "KSC-04pd1475",
+        "desc": "KENNEDY SPACE CENTER, FLA. - -   With rockets and main engine firing, the Boeing Delta II launch vehicle leaps off the pad at NASA’s Space Complex 2 on Vandenberg Air Force Base, Calif., carrying the "
+      },
+      {
+        "nasa_id": "KSC-04pd1474",
+        "date": "2004-07-15",
+        "title": "KSC-04pd1474",
+        "desc": "KENNEDY SPACE CENTER, FLA. -   With rockets and main engine firing, the Boeing Delta II launch vehicle leaps off the pad at NASA’s Space Complex 2 on Vandenberg Air Force Base, Calif., carrying the Au"
+      },
+      {
+        "nasa_id": "PIA22836",
+        "date": "2018-10-16",
+        "title": "MISR Records the View as NASA's Terra Satellite Passes Its 100,000th Orbit",
+        "desc": "On Oct. 6, 2018, NASA's Terra satellite became one of a handful of NASA satellite ever to complete 100,000 orbits. Launched in 1999, Terra and its five scientific instruments were originally slated to"
+      },
+      {
+        "nasa_id": "GSFC_20171208_Archive_e002131",
+        "date": "2017-12-08",
+        "title": "NASA Blue Marble 2007 West",
+        "desc": "<b>RELEASE DATE: OCTOBER 9, 2007</b>  <b>Credit: NASA/Goddard Space Flight Center/Reto Stöckli</b>  A day’s clouds. The shape and texture of the land. The living ocean. City lights as a beacon of huma"
+      },
+      {
+        "nasa_id": "PIA26103",
+        "date": "2024-10-11",
+        "title": "Icy Moons in Our Solar System That May Have Oceans Now",
+        "desc": "Scientists think six icy moons in our solar system may currently host oceans of liquid water beneath their outer surfaces. Arranged around Earth are images from NASA spacecraft of, clockwise from the "
+      },
+      {
+        "nasa_id": "GSFC_20171208_Archive_e002041",
+        "date": "2017-12-08",
+        "title": "Ice Island calves off Petermann Glacier",
+        "desc": "NASA image acquired August 5, 2010  On August 5, 2010, an enormous chunk of ice, roughly 97 square miles (251 square kilometers) in size, broke off the Petermann Glacier, along the northwestern coast "
+      },
+      {
+        "nasa_id": "GSFC_20171208_Archive_e002130",
+        "date": "2017-12-08",
+        "title": "NASA Blue Marble 2007 East",
+        "desc": "<b>RELEASE DATE: OCTOBER 9, 2007</b>  <b>Credit: NASA/Goddard Space Flight Center/Reto Stöckli</b>  A day’s clouds. The shape and texture of the land. The living ocean. City lights as a beacon of huma"
+      }
+    ],
+    "r2_modis_smoke_img": [
+      {
+        "nasa_id": "GSFC_20171208_Archive_e000711",
+        "date": "2017-12-08",
+        "title": "Smoke From Canadian Wildfires Drifts Down to U.S.",
+        "desc": "Canada has already had its share of wildfires this season, and the smoke from these wildfires is slowly drifting south over the United States' Midwest.  The drifting smoke can be seen in this Terra sa"
+      },
+      {
+        "nasa_id": "GSFC_20171208_Archive_e001751",
+        "date": "2017-12-08",
+        "title": "Smoke over the Bering Sea",
+        "desc": "Smoke from Far Eastern Russia’s spring wildfires reached the Bering Sea by May 11, 2012. The Moderate Resolution Imaging Spectroradiometer aboard NASA’s Terra satellite passed over the region at 23:30"
+      },
+      {
+        "nasa_id": "GSFC_20171208_Archive_e001383",
+        "date": "2017-12-08",
+        "title": "Satellite View of Rim Fire On August 25, 2013",
+        "desc": "On August 25, 2013, the Moderate Resolution Imaging Spectroradiometer (MODIS) on NASA’s Terra satellite acquired this image of the drought-fueled Rim fire burning in central California, near Yosemite "
+      },
+      {
+        "nasa_id": "GSFC_20171208_Archive_e000668",
+        "date": "2017-12-08",
+        "title": "Series of Wildfires in Northern California Continue Blazing",
+        "desc": "California has been hit hard the past few weeks with storms. Storms bring lightning and lightning strikes cause wildfires. Currently there are at least five fire complexes in the area including River,"
+      }
+    ],
+    "r2_viirs_noaa20_img": [
+      {
+        "nasa_id": "GSFC_20171208_Archive_e001637",
+        "date": "2017-12-08",
+        "title": "City Lights of South America’s Atlantic Coast",
+        "desc": "This image of part of the Atlantic coast of South America was acquired by the Suomi NPP satellite on the night of July 20, 2012. The image was made possible by the “day-night band” of the Visible Infr"
+      },
+      {
+        "nasa_id": "GSFC_20171208_Archive_e001638",
+        "date": "2017-12-08",
+        "title": "City Lights of South America’s Atlantic Coast",
+        "desc": "This image of part of the Atlantic coast of South America was acquired by the Suomi NPP satellite on the night of July 20, 2012. The image was made possible by the “day-night band” of the Visible Infr"
+      },
+      {
+        "nasa_id": "GSFC_20171208_Archive_e001593",
+        "date": "2017-12-08",
+        "title": "Black Marble - City Lights 2012",
+        "desc": "The night side of Earth twinkles with light, and the first thing to stand out is the cities. “Nothing tells us more about the spread of humans across the Earth than city lights,” asserts Chris Elvidge"
+      },
+      {
+        "nasa_id": "GSFC_20171208_Archive_e001588",
+        "date": "2017-12-08",
+        "title": "Black Marble - City Lights 2012 [hd animation]",
+        "desc": "The night side of Earth twinkles with light, and the first thing to stand out is the cities. “Nothing tells us more about the spread of humans across the Earth than city lights,” asserts Chris Elvidge"
+      }
+    ],
+    "r2_terra_all_vid": [
+      {
+        "nasa_id": "GSFC_20171011_Satellite_m12742_Wildfires",
+        "date": "2017-10-11",
+        "title": "NASA Satellites See Wildfires from Space",
+        "desc": "As wildfires burn across California, NASA satellites help gather data about where the fires are and how smoke travels across the state.  The smoke from the fires is even visible a million miles away f"
+      },
+      {
+        "nasa_id": "ksc_011005_aura_images",
+        "date": "2005-01-11",
+        "title": "KSC-05-S-00006",
+        "desc": "NASA's latest addition to its fleet of Earth-observing satellites is getting down to business and breaking new ground.  Launched in July of 2004, Aura --a powerful research platform in space -- is off"
+      },
+      {
+        "nasa_id": "GSFC_20180605_MODIS_m12819_EarthData",
+        "date": "2018-06-05",
+        "title": "NASA's Worldview – Two Decades of Earth Data",
+        "desc": "Powerful Earth-observing instruments aboard NASA's Terra and Aqua satellites, launched in 1999 and 2002, respectively, have observed nearly two decades of planetary change. Now, for the first time, al"
+      },
+      {
+        "nasa_id": "GSFC_20160613_JSC_m12275_Piers_Sellers",
+        "date": "2016-06-13",
+        "title": "Piers Sellers Media Resources: JSC Interview",
+        "desc": "Piers Sellers, who passed away on Dec. 23 more than a year after learning he had pancreatic cancer, leaves behind a dynamic legacy at NASA. As an astronaut he helped build the International Space Stat"
+      },
+      {
+        "nasa_id": "GSFC_20160613_Hyperwall_m12275_Piers_Sellers",
+        "date": "2016-06-13",
+        "title": "Piers Sellers Media Resources: At Goddard Hyperwall",
+        "desc": "Piers Sellers, who passed away on Dec. 23 more than a year after learning he had pancreatic cancer, leaves behind a dynamic legacy at NASA. As an astronaut he helped build the International Space Stat"
+      },
+      {
+        "nasa_id": "GSFC_20160613_Medal_m12275_Piers_Sellers_Nomination",
+        "date": "2016-06-13",
+        "title": "Piers Sellers Media Resources: Nomination Video for NASA's Distinguished Service Medal",
+        "desc": "Piers Sellers, who passed away on Dec. 23 more than a year after learning he had pancreatic cancer, leaves behind a dynamic legacy at NASA. As an astronaut he helped build the International Space Stat"
+      },
+      {
+        "nasa_id": "GSFC_20121018_Petermann_m11114_Ice_Island",
+        "date": "2012-10-18",
+        "title": "Petermann Ice Island 2012",
+        "desc": "In the spring and summer of 2012, land- and sea ice thinned in some regions within the Arctic Circle and completely disappeared in others. Satellites watched as a hurricane-force storm hovered over th"
+      }
+    ]
+  },
+  "wm": {
+    "m3_fiber_img": [
+      "File:Proposed fiber optic network service locations (51063336497).jpg",
+      "File:NBN Co fibre optic cable being laid in Tarcutta St in Wagga.jpg",
+      "File:NBN Co fibre optic cable being laid in Tarcutta St in Wagga (2).jpg",
+      "File:NBN Co fibre optic cable being laid in Tarcutta St in Wagga (5).jpg",
+      "File:NBN Co fibre optic cable being laid in Tarcutta St in Wagga (4).jpg",
+      "File:NBN Co fibre optic cable being laid in Tarcutta St in Wagga (7).jpg",
+      "File:NBN Co fibre optic cable being laid in Tarcutta St in Wagga (1).jpg",
+      "File:NBN Co fibre optic cable being laid in Tarcutta St in Wagga (3).jpg",
+      "File:NBN Co fibre optic cable being laid in Tarcutta St in Wagga (6).jpg",
+      "File:NBN Co fibre optic cable.jpg"
+    ],
+    "m3_datacenter_img": [],
+    "m3_tokyo_img": [],
+    "m3_japan_city_vid": [
+      "File:Skyline Dr at Big Meadows Shenandoah NP VA 2024-10-11 16-45-46 1.webm",
+      "File:Dubai skyline 2013.webm",
+      "File:Skyline homes.ogv",
+      "File:Chicago Skyline fron Edison Park.webm",
+      "File:London Skyline 3 2013-07-02.ogv",
+      "File:London Skyline 1 2013-07-02.ogv",
+      "File:London Skyline 2 2013-07-02.ogv",
+      "File:London Skyline 4 2013-07-02.ogv",
+      "File:Ice Storm 2022- Skyline Drive Clearing (52606754559).webm",
+      "File:Ice Storm 2022- Skyline Drive Clearing (52607000208).webm"
+    ],
+    "m3_optical_switch_img": [
+      "File:Fiber patch panel (14072890962).jpg",
+      "File:In Floor Patch Panel Fiber.jpg",
+      "File:Network Fiber Patch Front.jpg",
+      "File:Network Fiber Patch Rear 1.jpg",
+      "File:Network Fiber Patch Rear 2.jpg",
+      "File:Network Cat6 Fiber Patch Rear 3.jpg",
+      "File:Network Cat6 Fiber Patch Rear 1.jpg",
+      "File:Network Cat6 Fiber Patch Rear 2.jpg",
+      "File:Fiber-Panel-Rack.jpg",
+      "File:2018-09-02 - Glasfaser Hauptverteiler Klein Waabs.jpg"
+    ],
+    "r1_lattice_img": [
+      "File:Stanene microscopy.jpg",
+      "File:Beringia tjuly 13000bp 1.png",
+      "File:40750bp europe tjuly 2.png",
+      "File:40750bp europe precipitation annual 1.png"
+    ],
+    "r1_datacenter_vid": [
+      "File:Amazon Big Iron Inbound Processing Front End.webm",
+      "File:1975 Mainframe CPU Module - AMDAHL 470 - The Alternative to IBM S370 System.webm",
+      "File:3279-S3G-chart.webm",
+      "File:Hip Sled - How to perform a 45 degree leg press.webm",
+      "File:DotScale 2018 - Preeti Vaidya - Data Cartography.webm"
+    ],
+    "r2_terra_wm_img": [
+      "File:Korea 2003-05-01 NASA MODIS Terra 1km.jpg",
+      "File:Korea 2003-05-01 NASA MODIS Terra 500m.jpg",
+      "File:Korea 2003-05-01 NASA MODIS Terra 250m.jpg",
+      "File:Taiwan NASA Terra MODIS 23791.jpg",
+      "File:MODIS and VIIRS images of Northeastern US (SVS31239 - terra modis true color 20230801 1600).png",
+      "File:Caldor Fire Burn Scar (MODIS 2021-09-02).jpg",
+      "File:Tinder Fire (MODIS 2018-05-06).jpg",
+      "File:Tubbs Fire, 09 October, 2017, MODIS Terra visible satellite image.tif",
+      "File:Tubbs Fire, 09 October, 2017, MODIS Terra 721 satellite image.tif",
+      "File:Tubbs Fire, 10 October, 2017, MODIS terra 721 satellite image.tif"
+    ],
+    "r2_terra_wm_vid": [
+      "File:Worldview- True color imagery from Terra satellite (SVS5260 - D002 stage1 Main01 WorldView truecolor 2480x1240).webm",
+      "File:Worldview- True color imagery from Terra satellite (SVS5260 - travel D002 stage1 Main01 WorldView truecolor 1920x1080).webm",
+      "File:Monthly Net Primary Productivity.webm",
+      "File:Water Pours Into Australia’s Lake Eyre (154451).webm",
+      "File:An Unrelenting Tule Fog (1183232).webm",
+      "File:MOD17A2 M PSN.ogv",
+      "File:Hurricane Erin Roils in the Atlantic (154694).webm",
+      "File:Unnamed Crater in the Tyrrhena Terra Region of Mars (33674847998).webm",
+      "File:EOS - AM1 Beauty Shot (SVS183).webm",
+      "File:Fly over Xanthe Terra with Mars Express ESA513102.webm"
+    ],
+    "r2_firms_img": [
+      "File:Heavy Smoke over Canada (MODIS 2025-07-14).jpg",
+      "File:FIRMS 2023-06-03(@-77.9,48.7,7z).jpg",
+      "File:Fires in Manitoba (MODIS 2021-05-20).jpg",
+      "File:Fires across Saskatchewan (MODIS 2021-07-03).jpg",
+      "File:Fires in the Volga River Delta (MODIS 2019-09-19).jpg",
+      "File:Fires in Florida (MODIS 2026-06-19).jpg",
+      "File:Early Fire Season Sparks to Life in Southwest Alaska (MODIS 2022-06-10).jpg",
+      "File:Fires in Utah (MODIS 2026-06-24).jpg",
+      "File:Fires and smoke in southwestern Australia (MODIS 2015-09-30).jpg",
+      "File:Fires in Northwestern United States and Western Canada (MODIS).jpg"
+    ]
+  },
+  "cirg_links": [
+    "data:image/svg+xml,%3Csvg xmlns=",
+    "fonts/lmmono10-regular.otf",
+    "fonts/lmmonolt10-bold.otf",
+    "mailto:contact@cirg.org",
+    "statements/1/",
+    "https://sites.google.com/site/diveshhomepage/",
+    "https://crypto.stanford.edu/~dabo/",
+    "https://ic-people.epfl.ch/~achiesa/",
+    "https://gfenzi.io/",
+    "https://www.cs.jhu.edu/faculty/matthew-green/",
+    "https://cseweb.ucsd.edu/~nadiah/",
+    "https://sites.google.com/view/aayushjain/home",
+    "https://www.eecs.mit.edu/people/yael-kalai/",
+    "https://homes.cs.washington.edu/~rachel/",
+    "https://research.ibm.com/people/vadim-lyubashevsky",
+    "https://informatik.rub.de/may/",
+    "https://cseweb.ucsd.edu/~daniele/",
+    "https://www.di.ens.fr/~pnguyen/",
+    "https://web.eecs.umich.edu/~cpeikert/",
+    "https://qed-it.com/about-us/",
+    "https://www.noahsd.com/",
+    "https://homes.cs.washington.edu/~tessaro/",
+    "https://people.cs.georgetown.edu/jthaler/",
+    "https://cs-people.bu.edu/tromer/",
+    "https://people.csail.mit.edu/vinodv/",
+    "https://people.csail.mit.edu/rrw/",
+    "mailto:ADDRESS"
+  ],
+  "ntt_dec_links": [
+    "/en/newsrelease/2026/12/01/261201b.html",
+    "/en/newsrelease/2026/12/01/261201a.html"
+  ],
+  "nec_error": "HTTP Error 403: Forbidden",
+  "anthropic_readme": "# formal-math\n\nMachine-checked Lean 4 formalizations published by Anthropic. Each subdirectory is a self-contained Lake project with its own toolchain pin, README and build instructions; build from inside the subdirectory. Projects follow the layout of the [Palomar](https://palomar-registry.org/) submission template (`Challenge.lean` / `Solution.lean` / `comparator.json` / `formalization.yaml` at the project root) and are submitted to Palomar with the subdirectory as the selected project; the licence file Palomar reads is this repository's root `LICENSE`.\n\n| Project | Statement | Lean / Mathlib |\n|---|---|---|\n| [`zeta23/`](zeta23/) | More than two thirds of the zeros of the Riemann zeta function are simple and on the critical line (Alpöge–Furman, arXiv:2608.13637) | `leanprover/lean4:v4.33.0-rc2` / Mathlib `v4.33.0-rc2` |\n| [`3sum-apsp/`](3sum-apsp/) | Programs of a word RAM solve 3SUM in O(n^1.9992) steps and the (min,+)-product and APSP in O(n^2.99942) steps, on integers of polynomial size; also bounds for Exact Triangle and Zero-Weight k-Clique, and further results of the paper, item by item (Alman–Vassilevska Williams, arXiv:2610.06783) | `leanprover/lean4:v4.33.1` / Mathlib `v4.33.1` |\n| [`eth/`](eth/) | One deterministic Turing machine counts the satisfying assignments of every k-CNF with m ≥ 2 clauses on n ≥ 4 variables, each of which occurs, in 2^O(min{k^2 n log log n/√log n, km/√log m}) steps, which refutes the Exponential Time Hypothesis (Claude, [paper](eth/paper.pdf) in the folder) | `leanprover/lean4:v4.33.1` / Mathlib `v4.33.1` |\n| [`vp-vnp/`](vp-vnp/) | For every field, circuits for the Hamiltonian cycle polynomial, and for the permanent outside characteristic 2, need more than m^(c (log m)^(1/3)) gates for all large m, also for approximating circuits; so VP ≠ VNP and VNP is not contained in the closure of VP (Claude, [paper](vp-vnp/paper.pdf) in the folder) | `leanprover/lean4:v4.33.1` / Mathlib `0df444a` |\n| [`lattices/`](lattices/) | The main theorems of four papers on lattice problems and lattice-based cryptography, among them galactic quasi-polynomial quantum algorithms for integral and module lattices, stated for programs of a quantum word RAM (Claude, [papers](lattices/papers/) in the folder) | `leanprover/lean4:v4.34.1` / Mathlib `d13f23b7` |\n\n`lattices/` is not submitted to Palomar for now. It has no `formalization.yaml`, and CI verifies it only in a manual run (`workflow_dispatch`, projects = `lattices`), at tool pins of its own ([`.github/pins/lattices.env`](.github/pins/lattices.env)).\n\n## CI\n\nPull requests and pushes to `main` run [`.github/workflows/lean-projects.yml`](.github/workflows/lean-projects.yml) on each project folder whose files changed, and only on those; a change confined to CI configuration or documentation (`.github/`, this README, ...) verifies nothing, except that a change of `.github/pins/<project>.env` verifies that project, and a full run of every project without `MANUAL_ONLY=1` is started manually from the Actions tab (`workflow_dispatch`, projects = `all`). The `verify` job runs on the runner label in the repository/organization variable `LEAN_CI_RUNNER` when it is set (e.g. a GitHub larger runner such as `ubuntu-latest-16-cores`), otherwise on `ubuntu-latest`. Pull-request runs reuse the project's previous Lake build for the same toolchain and manifest (only changed modules are rebuilt); merges to `main` and manual runs build from scratch. A project whose pins file sets `SPLIT_JOBS=1` is verified from scratch by one job for the build and one for each comparator configuration; one that sets `MANUAL_ONLY=1` is verified only by a manual run that names it. A project passes when `lake build` succeeds on its pinned toolchain with no `sorry` outside the trusted comparator statement files (`Challenge.lean`, `Challenge/<Topic>.lean`), and when the [Palomar registry](https://github.com/PalomarRegistry)'s acceptance check — [`leanprover/comparator`](https://github.com/leanprover/comparator) with a toolchain-matched `lean4export`, the independent `nanoda` kernel and the `landrun` sandbox, at the registry's tool pins, or at the project's own pins in `.github/pins/<project>.env` where that file exists — prints `Your solution is okay!` for every comparator configuration the project declares ([`.github/scripts/comparator-check.sh`](.github/scripts/comparator-check.sh); run it locally with `cd <project> && bash ../.github/scripts/comparator-check.sh`).\n\nTo add a project: create a top-level directory with `lakefile.toml` (or `lakefile.lean`), `lean-toolchain`, `lake-manifest.json`, a Mathlib-only `Challenge` module stating the headline theorems, a `Solution` module proving them from the library, and at least one comparator configuration (`comparator.json` next to the lakefile, or `comparator/config*.json`); add a row to the table above.\n\n## License\n\nApache-2.0 — see [LICENSE](LICENSE). Individual projects may carry additional NOTICE files.\n",
+  "anthropic_contents": [
+    ".github",
+    ".gitignore",
+    "3sum-apsp",
+    "LICENSE",
+    "README.md",
+    "eth",
+    "lattices",
+    "vp-vnp",
+    "zeta23"
+  ],
+  "anthropic_license": {
+    "key": "apache-2.0",
+    "name": "Apache License 2.0",
+    "spdx_id": "Apache-2.0",
+    "url": "https://api.github.com/licenses/apache-2.0",
+    "node_id": "MDc6TGljZW5zZTI="
+  }
+}

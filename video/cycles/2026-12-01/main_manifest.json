@@ -1,0 +1,267 @@
+{
+  "cycle": "2026-12-01",
+  "status": "prepared-for-review",
+  "candidateOutput": "build/video/2026-12-01/newhorizons.mp4",
+  "promotedOutput": "build/video/newhorizons.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "duration": 257.0,
+  "openingSeconds": 16,
+  "subscribeWindow": [
+    30.0,
+    35.5
+  ],
+  "visualCounts": {
+    "M1": {
+      "stills": 5,
+      "motionScenes": 7,
+      "teaserScene": 1,
+      "distinctMotionFiles": 5
+    },
+    "M3": {
+      "stills": 4,
+      "motionScenes": 6,
+      "distinctMotionFiles": 6
+    }
+  },
+  "subscribeOverlay": "build/video/2026-12-01/overlays/subscribe.png",
+  "closing": "build/video/2026-12-01/overlays/closing-bg.png",
+  "closingPanel": "build/video/2026-12-01/overlays/closing-panel.png",
+  "closingBell": "build/video/2026-12-01/overlays/bell.png",
+  "sections": [
+    {
+      "id": "lead",
+      "story": "M1",
+      "title": "build/video/2026-12-01/overlays/title-cygnus.png",
+      "duration": 131.0,
+      "audio": "build/video/2026-12-01/audio/main-lead-assembled.wav",
+      "leadingSilence": 0.0,
+      "scenes": [
+        {
+          "id": "M1-01-hook",
+          "file": "assets/motion/2026-12-01/main/m1-s01-cygnus-launch-nov29.jpg",
+          "kind": "still",
+          "role": "direct",
+          "duration": 5.0
+        },
+        {
+          "id": "M1-02-support",
+          "file": "assets/motion/2026-12-01/main/m1-v01-falcon9-launch.mp4",
+          "kind": "motion",
+          "role": "contextual",
+          "seek": 9.0,
+          "duration": 7.0
+        },
+        {
+          "id": "M1-03-teaser",
+          "file": "assets/motion/2026-12-01/main/m3-v02-fiber-tips.webm",
+          "kind": "motion",
+          "role": "contextual",
+          "seek": 8.0,
+          "duration": 4.0
+        },
+        {
+          "id": "M1-04-capture",
+          "file": "assets/motion/2026-12-01/main/m1-s02-cygnus-capture-dec01.jpg",
+          "kind": "still",
+          "role": "direct",
+          "duration": 10.0
+        },
+        {
+          "id": "M1-05-unity",
+          "file": "assets/motion/2026-12-01/main/m1-s03-cygnus-unity.jpg",
+          "kind": "still",
+          "role": "contextual",
+          "duration": 11.0
+        },
+        {
+          "id": "M1-06-lab1",
+          "file": "assets/motion/2026-12-01/main/m1-v05-iss-research.mp4",
+          "kind": "motion",
+          "role": "contextual",
+          "seek": 10.0,
+          "duration": 12.0
+        },
+        {
+          "id": "M1-07-lab2",
+          "file": "assets/motion/2026-12-01/main/m1-v09-iss-scientist.mp4",
+          "kind": "motion",
+          "role": "contextual",
+          "seek": 34.0,
+          "duration": 12.0
+        },
+        {
+          "id": "M1-08-glovebox",
+          "file": "assets/motion/2026-12-01/main/m1-s05-iss-glovebox.jpg",
+          "kind": "still",
+          "role": "contextual",
+          "duration": 11.0
+        },
+        {
+          "id": "M1-09-lab3",
+          "file": "assets/motion/2026-12-01/main/m1-v05-iss-research.mp4",
+          "kind": "motion",
+          "role": "contextual",
+          "seek": 25.0,
+          "duration": 12.0
+        },
+        {
+          "id": "M1-10-ledbio",
+          "file": "assets/motion/2026-12-01/main/m1-v09-iss-scientist.mp4",
+          "kind": "motion",
+          "role": "contextual",
+          "seek": 142.0,
+          "duration": 12.0
+        },
+        {
+          "id": "M1-11-planthab",
+          "file": "assets/motion/2026-12-01/main/m1-s04-plant-habitat.jpg",
+          "kind": "still",
+          "role": "contextual",
+          "duration": 11.0
+        },
+        {
+          "id": "M1-12-crops",
+          "file": "assets/motion/2026-12-01/main/m1-v06-iss-crops.mp4",
+          "kind": "motion",
+          "role": "contextual",
+          "seek": 76.0,
+          "duration": 12.0
+        },
+        {
+          "id": "M1-13-microg",
+          "file": "assets/motion/2026-12-01/main/m1-v10-don-pettit-sci.mp4",
+          "kind": "motion",
+          "role": "contextual",
+          "seek": 150.0,
+          "duration": 12.0
+        }
+      ]
+    },
+    {
+      "id": "second",
+      "story": "M3",
+      "title": "build/video/2026-12-01/overlays/title-openapn.png",
+      "duration": 116.0,
+      "audio": "build/video/2026-12-01/audio/main-second.mp3",
+      "leadingSilence": 0.4,
+      "scenes": [
+        {
+          "id": "M3-01-tokyo",
+          "file": "assets/motion/2026-12-01/main/m3-s05-tokyo-tower.jpg",
+          "kind": "still",
+          "role": "contextual",
+          "duration": 11.0
+        },
+        {
+          "id": "M3-02-shibuya",
+          "file": "assets/motion/2026-12-01/main/m3-v01-shibuya-tokyo.webm",
+          "kind": "motion",
+          "role": "contextual",
+          "seek": 8.0,
+          "duration": 12.0
+        },
+        {
+          "id": "M3-03-fiber-coil",
+          "file": "assets/motion/2026-12-01/main/m3-s02-fiber-illuminated.jpg",
+          "kind": "still",
+          "role": "contextual",
+          "duration": 11.0
+        },
+        {
+          "id": "M3-04-fiber-tips",
+          "file": "assets/motion/2026-12-01/main/m3-v02-fiber-tips.webm",
+          "kind": "motion",
+          "role": "contextual",
+          "seek": 22.0,
+          "duration": 12.0
+        },
+        {
+          "id": "M3-05-patch",
+          "file": "assets/motion/2026-12-01/main/m3-s03-fiber-patch.jpg",
+          "kind": "still",
+          "role": "contextual",
+          "duration": 11.0
+        },
+        {
+          "id": "M3-06-skytree",
+          "file": "assets/motion/2026-12-01/main/m3-v05-tokyo-skytree.webm",
+          "kind": "motion",
+          "role": "contextual",
+          "seek": 40.0,
+          "duration": 12.0
+        },
+        {
+          "id": "M3-07-ntt",
+          "file": "assets/motion/2026-12-01/main/m3-s01-ntt-yoyogi-clean.png",
+          "kind": "still",
+          "role": "contextual",
+          "duration": 11.0
+        },
+        {
+          "id": "M3-08-storm",
+          "file": "assets/motion/2026-12-01/main/m3-v06-tokyo-rain.webm",
+          "kind": "motion",
+          "role": "contextual",
+          "seek": 0.2,
+          "duration": 10.0
+        },
+        {
+          "id": "M3-09-night",
+          "file": "assets/motion/2026-12-01/main/m3-v04-tokyo-tower-night.webm",
+          "kind": "motion",
+          "role": "contextual",
+          "seek": 1.5,
+          "duration": 12.0
+        },
+        {
+          "id": "M3-10-bridge",
+          "file": "assets/motion/2026-12-01/main/m3-v07-rainbow-bridge.webm",
+          "kind": "motion",
+          "role": "contextual",
+          "seek": 78.0,
+          "duration": 14.0
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "closing": true,
+      "duration": 10.0,
+      "audio": "build/video/2026-12-01/audio/main-closing.mp3",
+      "leadingSilence": 1.8
+    }
+  ],
+  "hashes": {
+    "assets/motion/2026-12-01/main/m1-s01-cygnus-launch-nov29.jpg": "785be9e67cd997c88f182ca5687d3eaf336f948446ed39fdea97fbd4f045e1f2",
+    "assets/motion/2026-12-01/main/m1-s02-cygnus-capture-dec01.jpg": "b65d0e737a886180c91f221c0653eecba9e3be84dfef4b6869e57f38d3fd50b4",
+    "assets/motion/2026-12-01/main/m1-s03-cygnus-unity.jpg": "68b0a36796e81cb34f4987d5e52b7dab710d51edec3c0809e067759a98f78aed",
+    "assets/motion/2026-12-01/main/m1-s04-plant-habitat.jpg": "8f6f52cdcdf38dd066167c2a41dd75668235ba4d6ff0b446c7f871667cee6eb1",
+    "assets/motion/2026-12-01/main/m1-s05-iss-glovebox.jpg": "6d20100bd4e4b54376c2138eaaf1c28066cc544c7f22998ea047c9122a83cca6",
+    "assets/motion/2026-12-01/main/m1-v01-falcon9-launch.mp4": "fcef30b3bc97a0907911b2a53e02d7bfcfb51e61efb8e40604c08092af187f0c",
+    "assets/motion/2026-12-01/main/m1-v05-iss-research.mp4": "ad520300b660f8eee6a4491aff4a9197469dd6c55cab29a94d250335eee33d91",
+    "assets/motion/2026-12-01/main/m1-v06-iss-crops.mp4": "e16525f40c945061300ddb40be3c8610f9cab5140ee5b1dfbec54cf1ab147ce3",
+    "assets/motion/2026-12-01/main/m1-v09-iss-scientist.mp4": "a029e11599fa4bcaf57db02547833ba9577edf2e25e51c19508fb52671d29842",
+    "assets/motion/2026-12-01/main/m1-v10-don-pettit-sci.mp4": "ce7e273b9e91860a38a9ab9492a8a31d8ce8b06752da6f8e7093841e2bd59cf0",
+    "assets/motion/2026-12-01/main/m3-s01-ntt-yoyogi-clean.png": "29a92f8b7125332dd60fe7dbda02ce03ae10fa89e41ec338d6f424e2fd67e319",
+    "assets/motion/2026-12-01/main/m3-s02-fiber-illuminated.jpg": "fa33da98cc8e1b5a6f82733fe65fd115cca353f85f8151366c80fb3d32f5c871",
+    "assets/motion/2026-12-01/main/m3-s03-fiber-patch.jpg": "dcc4a2b470c35350e2a241f63955fbc6aa25dea269ce783938846ba17284b69b",
+    "assets/motion/2026-12-01/main/m3-s05-tokyo-tower.jpg": "3729ee5220090c54a9c12f79f99ea0bf7f46bdb88da2d61b4a712c52aaef2877",
+    "assets/motion/2026-12-01/main/m3-v01-shibuya-tokyo.webm": "b002bee56f416eddcc4dc3fb78079fe1ef4b13d47bf925930ee20a22a7487cde",
+    "assets/motion/2026-12-01/main/m3-v02-fiber-tips.webm": "8015ee2deb9fa9d6c4d273fb0d5a4c6c0c41d53861fdb57546e74410d16af1a6",
+    "assets/motion/2026-12-01/main/m3-v04-tokyo-tower-night.webm": "7f27af4c5a15f56727db36d4d4a37efb554b3262aea8638af5464a3ed304cf6e",
+    "assets/motion/2026-12-01/main/m3-v05-tokyo-skytree.webm": "7e45f06fcb02a7f3ea4d81b2e29509597e86bef974fec025b384b7d34af73bc6",
+    "assets/motion/2026-12-01/main/m3-v06-tokyo-rain.webm": "6b428045020da00146b447da81b53b4424d5241678c1d440adfb961bcdd778f9",
+    "assets/motion/2026-12-01/main/m3-v07-rainbow-bridge.webm": "125be893e34108c6b26c8ee4a9624f7b064ba0c49c0d7078a9edc2a3c340e3e6",
+    "build/video/2026-12-01/audio/main-closing.mp3": "012f445306a2770a94aa222677b8e54aaf520cbd659a816152da7633afb65bbe",
+    "build/video/2026-12-01/audio/main-lead-assembled.wav": "00d50636a9def21680b06a6e88c355439ffdde85455ebb78bda55e951b071db5",
+    "build/video/2026-12-01/audio/main-second.mp3": "7737c6cc823cf208e82c2b0454b33ec27580126c57a71b5a21dd62a57338c89f",
+    "build/video/2026-12-01/overlays/bell.png": "eabdf3a29c5eca01a22763eff919166bb5416ceb30a13e49857932f161668667",
+    "build/video/2026-12-01/overlays/closing-bg.png": "d8c5af2a1705cacbdcf8f3773540be5e04b340861b1cc23e994aa7da8eab07f9",
+    "build/video/2026-12-01/overlays/closing-panel.png": "1877cd5e196c6d87016ef69a728dc37cb2a3f635f70ddee205d9c7adef53efcb",
+    "build/video/2026-12-01/overlays/subscribe.png": "83595458a54176219be5bf583994ac5e59887965954cd0758fa998c9076958fb",
+    "build/video/2026-12-01/overlays/title-cygnus.png": "db35db01510019af5de3f85e4159e10176b821091ffdb7e3f2460a60f18d668d",
+    "build/video/2026-12-01/overlays/title-openapn.png": "1480df8793dadfb797ef85f41f9d863cbbba9e4c1fad32d5fd47a7272285ba72"
+  }
+}

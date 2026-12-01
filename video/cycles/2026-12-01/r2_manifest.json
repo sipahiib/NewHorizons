@@ -1,0 +1,87 @@
+{
+  "cycle": "2026-12-01",
+  "reel": "R2",
+  "gateToken": "R2_RENDER_GATE: PASS",
+  "status": "prepared-for-review",
+  "output": "build/reels/2026-12-01/planet-earth-nasa-terra-ends.mp4",
+  "audio": "build/video/2026-12-01/audio/r2-earth.mp3",
+  "leadingSilence": 0.2,
+  "titleOverlay": "build/reels/2026-12-01/r2-overlays/title.png",
+  "ctaOverlay": "build/reels/2026-12-01/r2-overlays/cta.png",
+  "title": "NASA TERRA ENDS 27-YEAR MISSION",
+  "titleSeconds": 5.5,
+  "ctaSeconds": 3.0,
+  "duration": 45.0,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "visualCounts": {
+    "segments": 7,
+    "stills": 6,
+    "motionClips": 1
+  },
+  "scenes": [
+    {
+      "id": "R2-01-bluemarble",
+      "file": "assets/motion/2026-12-01/r2/r2-s05-blue-marble.jpg",
+      "kind": "still",
+      "role": "direct",
+      "duration": 6.5
+    },
+    {
+      "id": "R2-02-launch",
+      "file": "assets/motion/2026-12-01/r2/r2-s01-terra-launch.jpg",
+      "kind": "still",
+      "role": "direct",
+      "duration": 6.5
+    },
+    {
+      "id": "R2-03-worldview",
+      "file": "assets/motion/2026-12-01/r2/r2-v01-terra-worldview.webm",
+      "kind": "motion",
+      "role": "direct",
+      "seek": 0.0,
+      "duration": 4.8
+    },
+    {
+      "id": "R2-04-smoke",
+      "file": "assets/motion/2026-12-01/r2/r2-s02-modis-smoke.jpg",
+      "kind": "still",
+      "role": "direct",
+      "duration": 6.7
+    },
+    {
+      "id": "R2-05-caldor",
+      "file": "assets/motion/2026-12-01/r2/r2-s06-modis-caldor.jpg",
+      "kind": "still",
+      "role": "direct",
+      "duration": 5.0
+    },
+    {
+      "id": "R2-06-florida26",
+      "file": "assets/motion/2026-12-01/r2/r2-s03-modis-florida-2026.jpg",
+      "kind": "still",
+      "role": "direct",
+      "duration": 7.5
+    },
+    {
+      "id": "R2-07-noaa20",
+      "file": "assets/motion/2026-12-01/r2/r2-s04-noaa20-viirs.jpg",
+      "kind": "still",
+      "role": "direct",
+      "duration": 8.0
+    }
+  ],
+  "hashes": {
+    "assets/motion/2026-12-01/r2/r2-s01-terra-launch.jpg": "e259b6a031155bfcaac58eed712a9c89863d0002d4dfbd4e9c247c160be02783",
+    "assets/motion/2026-12-01/r2/r2-s02-modis-smoke.jpg": "228b195107d06e9dd373b9c8b77389ce5c4312fceebcfd030e4ec0aef1e9d5cf",
+    "assets/motion/2026-12-01/r2/r2-s03-modis-florida-2026.jpg": "a4e0984428ff6cf2c1d91b5ff56ee50d9b91c566183e80ee04ee20230a40bfb3",
+    "assets/motion/2026-12-01/r2/r2-s04-noaa20-viirs.jpg": "53ee97455365fcfdd072e1766971a8a8420f1fedf9fdc5ca467255946ecbf519",
+    "assets/motion/2026-12-01/r2/r2-s05-blue-marble.jpg": "4dfedb2f47cb95c07acce5b59324723c02dc1cc7e3d3f88ce69183bed05a4767",
+    "assets/motion/2026-12-01/r2/r2-s06-modis-caldor.jpg": "c7b44345b1c1b8616506d32aa13a5a1b447b9a18823dba6da96d52d8f1dd543f",
+    "assets/motion/2026-12-01/r2/r2-v01-terra-worldview.webm": "e229b272d68900eabd2b6f0ed094b66c9045c2900f16d7a0740c13ec5cfa1064",
+    "build/reels/2026-12-01/r2-overlays/cta.png": "10408dd3f04195fb825baf8ae75426435a1ccf88b3f850fb5a2a77f5fe9aa239",
+    "build/reels/2026-12-01/r2-overlays/title.png": "e45cce11a3a252e5870d03b3893a0ad5a812a927dc35fec8b95d9fced5ffbe86",
+    "build/video/2026-12-01/audio/r2-earth.mp3": "6765071f96ba6a59a7006c2f63ab28c9ef20a9241b0a27c93613ba08ae8d1cad"
+  }
+}

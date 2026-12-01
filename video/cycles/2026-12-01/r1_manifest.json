@@ -1,0 +1,88 @@
+{
+  "cycle": "2026-12-01",
+  "reel": "R1",
+  "gateToken": "R1_RENDER_GATE: PASS",
+  "status": "prepared-for-review",
+  "output": "build/reels/2026-12-01/future-of-ai-claude-quantum-lattices.mp4",
+  "audio": "build/video/2026-12-01/audio/r1-ai.mp3",
+  "leadingSilence": 0.3,
+  "titleOverlay": "build/reels/2026-12-01/r1-overlays/title.png",
+  "ctaOverlay": "build/reels/2026-12-01/r1-overlays/cta.png",
+  "title": "AI FINDS QUANTUM LATTICE ATTACK",
+  "titleSeconds": 5.5,
+  "ctaSeconds": 3.0,
+  "duration": 45.0,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "visualCounts": {
+    "segments": 7,
+    "stills": 5,
+    "motionClips": 2
+  },
+  "scenes": [
+    {
+      "id": "R1-01-padlock",
+      "file": "assets/motion/2026-12-01/r1/r1-s01-lattice-padlock.png",
+      "kind": "still",
+      "role": "contextual",
+      "duration": 6.5
+    },
+    {
+      "id": "R1-02-lattice",
+      "file": "assets/motion/2026-12-01/r1/r1-s05-hex-lattice.png",
+      "kind": "still",
+      "role": "contextual",
+      "duration": 6.5
+    },
+    {
+      "id": "R1-03-zurich",
+      "file": "assets/motion/2026-12-01/r1/r1-v02-ibm-zurich-pqc.webm",
+      "kind": "motion",
+      "role": "direct",
+      "seek": 34.0,
+      "duration": 6.0
+    },
+    {
+      "id": "R1-04-qsystem",
+      "file": "assets/motion/2026-12-01/r1/r1-s02-quantum-system.jpg",
+      "kind": "still",
+      "role": "contextual",
+      "duration": 6.5
+    },
+    {
+      "id": "R1-05-qsuper",
+      "file": "assets/motion/2026-12-01/r1/r1-v03-quantum-supercomputer.webm",
+      "kind": "motion",
+      "role": "contextual",
+      "seek": 81.5,
+      "duration": 6.5
+    },
+    {
+      "id": "R1-06-cryo",
+      "file": "assets/motion/2026-12-01/r1/r1-s03-cryo-cables.png",
+      "kind": "still",
+      "role": "contextual",
+      "duration": 6.5
+    },
+    {
+      "id": "R1-07-rack",
+      "file": "assets/motion/2026-12-01/r1/r1-s04-datacenter-rack.jpg",
+      "kind": "still",
+      "role": "contextual",
+      "duration": 6.5
+    }
+  ],
+  "hashes": {
+    "assets/motion/2026-12-01/r1/r1-s01-lattice-padlock.png": "d6fd3d7f752fff7b8832f1eb168b4498ede478d50da8923ac5fa86093786a330",
+    "assets/motion/2026-12-01/r1/r1-s02-quantum-system.jpg": "1a9ab37feb3eb904a732ffd000c113f9257edf7b03e44f8e47a718dd7baa1e70",
+    "assets/motion/2026-12-01/r1/r1-s03-cryo-cables.png": "c54f524d5131f36145d14ded02335143a06849e9f65417cd0498301e7728923b",
+    "assets/motion/2026-12-01/r1/r1-s04-datacenter-rack.jpg": "5d4d383730b304c53e948f885a920ef524170023589391dbf0a1cfb27cd48e24",
+    "assets/motion/2026-12-01/r1/r1-s05-hex-lattice.png": "d2d09e7d96b6fd6c1c6d2d3799e17c3880cabc0021f018fd8c452503b45b59fb",
+    "assets/motion/2026-12-01/r1/r1-v02-ibm-zurich-pqc.webm": "d4f44106d36c101f3651dd643e829d8a7f9abdb299bf0c5c5508ba8272cde0b4",
+    "assets/motion/2026-12-01/r1/r1-v03-quantum-supercomputer.webm": "4b1b15d004f7a45e99e9ee86aa78b72db204ce0dabd9e506c66eec909ee16d2a",
+    "build/reels/2026-12-01/r1-overlays/cta.png": "10408dd3f04195fb825baf8ae75426435a1ccf88b3f850fb5a2a77f5fe9aa239",
+    "build/reels/2026-12-01/r1-overlays/title.png": "b499929c857e5a396481e5ad35d44800d1aefe61e39c7387e19e2fa3493dcc6d",
+    "build/video/2026-12-01/audio/r1-ai.mp3": "736261e37ca51415ae2bf296f5a44df5a9215cf3eada04a894b515e733753f42"
+  }
+}

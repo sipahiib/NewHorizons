@@ -1,29 +1,37 @@
 {
-  "cycle": "2026-11-13",
-  "output": "build/video/2026-11-13/newhorizons.mp4",
-  "sha256": "52e91a4b32151d4c280b412f728fde21e9e80142e10310ee1fefd2a95f46867f",
+  "cycle": "2026-12-01",
+  "output": "build/video/2026-12-01/newhorizons.mp4",
+  "sha256": "7fc44a9fc31de865a806af3e51bc5050432d1efedb2c5c67c0c1884ab0fb4223",
+  "reels": {
+    "r1": {
+      "output": "build/reels/2026-12-01/future-of-ai-claude-quantum-lattices.mp4",
+      "sha256": "5bbe5c8416c4ddde566924bce4f7b790da048a7c188743f1f1b84de02c614677"
+    },
+    "r2": {
+      "output": "build/reels/2026-12-01/planet-earth-nasa-terra-ends.mp4",
+      "sha256": "00e1797caaa55186f1ef85d863bb1b77d7cb68aab81c1531037f33c47f1ce793"
+    }
+  },
   "technicalAndSampledVisualQA": "passed",
   "human_approval": {
     "complete_viewing": {
       "status": "passed",
       "evidence": {
         "type": "user-confirmation",
-        "text": "onaylıyorum",
-        "date": "2026-11-13",
-        "timezone": "Europe/Istanbul",
-        "scope": "complete viewing and listening of linked 170-second main candidate",
-        "sha256": "52e91a4b32151d4c280b412f728fde21e9e80142e10310ee1fefd2a95f46867f"
+        "text": "accept",
+        "date": "2026-12-01T15:33:34+03:00",
+        "scope": "main video (257.0s) and Reels R1-A (45.0s) and R2-A (45.0s)",
+        "sha256": "7fc44a9fc31de865a806af3e51bc5050432d1efedb2c5c67c0c1884ab0fb4223"
       }
     },
     "complete_listening": {
       "status": "passed",
       "evidence": {
         "type": "user-confirmation",
-        "text": "onaylıyorum",
-        "date": "2026-11-13",
-        "timezone": "Europe/Istanbul",
-        "scope": "complete viewing and listening of linked 170-second main candidate",
-        "sha256": "52e91a4b32151d4c280b412f728fde21e9e80142e10310ee1fefd2a95f46867f"
+        "text": "accept",
+        "date": "2026-12-01T15:33:34+03:00",
+        "scope": "main video (257.0s) and Reels R1-A (45.0s) and R2-A (45.0s)",
+        "sha256": "7fc44a9fc31de865a806af3e51bc5050432d1efedb2c5c67c0c1884ab0fb4223"
       }
     }
   },
@@ -31,6 +39,6 @@
   "delivery_allowed": true,
   "cleanup_allowed": false,
   "publishing_authorised": false,
-  "distribution_rights": "Hubble image-specific third-party rights remain unresolved",
-  "previous_main_preserved": "build/video/2026-11-03/newhorizons.mp4"
+  "distribution_rights": "Review CC BY-SA 3.0/4.0 obligations for Main (M3) and Reel R1-A in video/cycles/2026-12-01/CREDITS.md before any eventual authorised publication",
+  "previous_main_preserved": "build/video/2026-11-23/newhorizons.mp4"
 }

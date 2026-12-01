@@ -1,0 +1,17 @@
+{
+  "main-hook": 6.648,
+  "main-support": 6.192,
+  "main-teaser": 5.28,
+  "main-lead": 112.152,
+  "main-second": 113.736,
+  "main-closing": 5.736,
+  "r1-ai": 41.736,
+  "r2-earth": 42.336,
+  "opening_assembled": 16.0,
+  "lead_total": 131.0,
+  "second_total": 116.0,
+  "closing_total": 10.0,
+  "main_total_runtime": 257.0,
+  "r1_total_runtime": 45.0,
+  "r2_total_runtime": 45.0
+}
